@@ -1,0 +1,7 @@
+<svg width="140" height="48" viewBox="0 0 140 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M12 13L33 11L37 14V36L16 38L12 34V13Z" fill="#FFFFFF" stroke="#191A23" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M12 13L16 16L37 14" stroke="#191A23" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M16 16V38" stroke="#191A23" stroke-width="2"/>
+  <path d="M21 32V21L29 31V20" stroke="#191A23" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="46" y="31" fill="#191A23" font-family="'Space Grotesk', Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.4">Notion</text>
+</svg>

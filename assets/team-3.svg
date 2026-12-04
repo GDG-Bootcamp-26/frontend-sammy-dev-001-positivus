@@ -1,0 +1,19 @@
+<svg width="106" height="106" viewBox="0 0 106 106" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <path id="clover3" d="M53 6C68 6 76 15 76 26C87 26 96 34 96 49C96 64 87 72 76 72C76 83 68 92 53 92C38 92 30 83 30 72C19 72 10 64 10 49C10 34 19 26 30 26C30 15 38 6 53 6Z"/>
+    <clipPath id="clip3"><use href="#clover3"/></clipPath>
+  </defs>
+  <use href="#clover3" transform="translate(6 7)" fill="#191A23"/>
+  <use href="#clover3" fill="#B9FF66" stroke="#191A23" stroke-width="2"/>
+  <g clip-path="url(#clip3)">
+    <path d="M22 96C24 76 37 68 53 68C69 68 82 76 84 96Z" fill="#3B3D4A"/>
+    <rect x="46" y="54" width="14" height="16" rx="6" fill="#D5D5D5"/>
+    <circle cx="53" cy="43" r="16" fill="#E2E2E2" stroke="#191A23" stroke-width="1.8"/>
+    <!-- wavy hair + beard -->
+    <path d="M36 41C35 28 43 22 54 22C64 22 71 29 69 41C65 34 57 31 48 33C42 34 39 37 36 41Z" fill="#191A23"/>
+    <path d="M39 46C40 55 46 59 53 59C60 59 66 55 67 46C64 51 59 53 53 53C47 53 42 51 39 46Z" fill="#2A2B36"/>
+    <circle cx="47.5" cy="41.5" r="1.8" fill="#191A23"/>
+    <circle cx="58.5" cy="41.5" r="1.8" fill="#191A23"/>
+    <path d="M49 48.5H57" stroke="#E2E2E2" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+</svg>

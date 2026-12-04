@@ -1,0 +1,9 @@
+<svg width="135" height="48" viewBox="0 0 135 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <text x="6" y="31" fill="#191A23" font-family="'Space Grotesk', Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="-0.5">HubSp</text>
+  <circle cx="88" cy="24" r="7" stroke="#191A23" stroke-width="3.2"/>
+  <circle cx="88" cy="12" r="2.6" fill="#191A23"/>
+  <circle cx="98" cy="18" r="2.2" fill="#191A23"/>
+  <line x1="88" y1="14" x2="88" y2="17" stroke="#191A23" stroke-width="2.2"/>
+  <line x1="94" y1="20" x2="97" y2="18.5" stroke="#191A23" stroke-width="2.2"/>
+  <text x="100" y="31" fill="#191A23" font-family="'Space Grotesk', Arial, sans-serif" font-size="23" font-weight="700">t</text>
+</svg>

@@ -1,0 +1,5 @@
+<svg width="130" height="48" viewBox="0 0 130 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <text x="8" y="28" fill="#191A23" font-family="'Space Grotesk', Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="-0.8">amazon</text>
+  <path d="M20 34C42 44 76 44 102 32" stroke="#191A23" stroke-width="3" stroke-linecap="round"/>
+  <path d="M96 30L104 31.5L100 39" stroke="#191A23" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

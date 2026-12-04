@@ -1,0 +1,22 @@
+<svg width="106" height="106" viewBox="0 0 106 106" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <path id="clover6" d="M53 6C68 6 76 15 76 26C87 26 96 34 96 49C96 64 87 72 76 72C76 83 68 92 53 92C38 92 30 83 30 72C19 72 10 64 10 49C10 34 19 26 30 26C30 15 38 6 53 6Z"/>
+    <clipPath id="clip6"><use href="#clover6"/></clipPath>
+  </defs>
+  <use href="#clover6" transform="translate(6 7)" fill="#191A23"/>
+  <use href="#clover6" fill="#B9FF66" stroke="#191A23" stroke-width="2"/>
+  <g clip-path="url(#clip6)">
+    <path d="M22 96C25 75 37 68 53 68C69 68 81 75 84 96Z" fill="#2A2B36"/>
+    <!-- curly hair silhouette -->
+    <circle cx="38" cy="36" r="10" fill="#191A23"/>
+    <circle cx="68" cy="36" r="10" fill="#191A23"/>
+    <circle cx="53" cy="28" r="13" fill="#191A23"/>
+    <circle cx="35" cy="50" r="8" fill="#191A23"/>
+    <circle cx="71" cy="50" r="8" fill="#191A23"/>
+    <rect x="46" y="55" width="14" height="15" rx="6" fill="#DFDFDF"/>
+    <circle cx="53" cy="43" r="15" fill="#EBEBEB" stroke="#191A23" stroke-width="1.8"/>
+    <circle cx="47.5" cy="42.5" r="1.7" fill="#191A23"/>
+    <circle cx="58.5" cy="42.5" r="1.7" fill="#191A23"/>
+    <path d="M48 49.5C51 51.5 55 51.5 58 49.5" stroke="#191A23" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+</svg>

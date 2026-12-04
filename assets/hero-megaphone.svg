@@ -1,0 +1,67 @@
+<svg width="600" height="515" viewBox="0 0 600 515" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- subtle orbital rings -->
+  <g stroke="#191A23" stroke-width="1.5" opacity="0.85">
+    <ellipse cx="290" cy="275" rx="235" ry="92" transform="rotate(27 290 275)"/>
+    <ellipse cx="290" cy="295" rx="235" ry="92" transform="rotate(27 290 295)"/>
+    <ellipse cx="290" cy="315" rx="235" ry="92" transform="rotate(27 290 315)"/>
+  </g>
+
+  <!-- decorative dots and stars -->
+  <circle cx="96" cy="94" r="14" fill="#191A23"/>
+  <circle cx="48" cy="222" r="22" fill="#B9FF66"/>
+  <circle cx="448" cy="402" r="11" fill="#B9FF66"/>
+  <path d="M98 370L106 392L128 400L106 408L98 430L90 408L68 400L90 392L98 370Z" fill="#191A23"/>
+  <path d="M356 426L361 440L375 445L361 450L356 464L351 450L337 445L351 440L356 426Z" fill="#191A23"/>
+
+  <!-- megaphone handle and base -->
+  <g transform="rotate(-24 270 250)">
+    <path d="M192 275L168 352C165 360 171 368 180 368H205C212 368 218 363 220 356L242 282Z" fill="#191A23"/>
+    <path d="M180 282L158 352C156 359 161 366 169 366H190" stroke="#B9FF66" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- megaphone cone back -->
+    <rect x="130" y="218" width="76" height="68" rx="18" fill="#191A23"/>
+    <rect x="122" y="232" width="18" height="40" rx="8" fill="#B9FF66" stroke="#191A23" stroke-width="2.5"/>
+
+    <!-- megaphone cone body -->
+    <path d="M198 214L382 146V358L198 290V214Z" fill="#FFFFFF" stroke="#191A23" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M198 260L382 308V358L198 290V260Z" fill="#B9FF66" stroke="#191A23" stroke-width="3" stroke-linejoin="round"/>
+
+    <!-- megaphone rim -->
+    <ellipse cx="384" cy="252" rx="34" ry="106" fill="#191A23" stroke="#191A23" stroke-width="3"/>
+    <ellipse cx="378" cy="252" rx="22" ry="88" fill="#B9FF66"/>
+    <ellipse cx="374" cy="252" rx="13" ry="62" fill="#191A23"/>
+
+    <!-- sound lines -->
+    <path d="M432 210L464 196" stroke="#191A23" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M442 252H480" stroke="#191A23" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M432 294L464 308" stroke="#191A23" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- floating social / marketing badges -->
+  <!-- heart badge (dark) -->
+  <g transform="translate(362, 52)">
+    <circle cx="34" cy="34" r="32" fill="#191A23"/>
+    <path d="M34 48C34 48 18 37.5 18 26.8C18 22 21.8 18.5 26.2 18.5C29.4 18.5 32.1 20.3 34 22.8C35.9 20.3 38.6 18.5 41.8 18.5C46.2 18.5 50 22 50 26.8C50 37.5 34 48 34 48Z" fill="#FFFFFF"/>
+  </g>
+
+  <!-- share badge (lime) -->
+  <g transform="translate(466, 98)">
+    <circle cx="32" cy="32" r="30" fill="#B9FF66" stroke="#191A23" stroke-width="2.5"/>
+    <circle cx="22" cy="32" r="4.5" fill="#191A23"/>
+    <circle cx="40" cy="22" r="4.5" fill="#191A23"/>
+    <circle cx="40" cy="42" r="4.5" fill="#191A23"/>
+    <path d="M26 30L36 24M26 34L36 40" stroke="#191A23" stroke-width="2.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- play / video badge (dark) -->
+  <g transform="translate(486, 206)">
+    <circle cx="32" cy="32" r="30" fill="#191A23"/>
+    <path d="M26 20L45 32L26 44V20Z" fill="#B9FF66"/>
+  </g>
+
+  <!-- location / targeting badge (lime) -->
+  <g transform="translate(462, 314)">
+    <circle cx="30" cy="30" r="28" fill="#B9FF66" stroke="#191A23" stroke-width="2.5"/>
+    <path d="M30 15C24.5 15 20 19.5 20 25C20 32.2 30 44 30 44C30 44 40 32.2 40 25C40 19.5 35.5 15 30 15ZM30 28.5C28.1 28.5 26.5 26.9 26.5 25C26.5 23.1 28.1 21.5 30 21.5C31.9 21.5 33.5 23.1 33.5 25C33.5 26.9 31.9 28.5 30 28.5Z" fill="#191A23"/>
+  </g>
+</svg>

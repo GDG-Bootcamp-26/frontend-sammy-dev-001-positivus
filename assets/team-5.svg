@@ -1,0 +1,18 @@
+<svg width="106" height="106" viewBox="0 0 106 106" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <path id="clover5" d="M53 6C68 6 76 15 76 26C87 26 96 34 96 49C96 64 87 72 76 72C76 83 68 92 53 92C38 92 30 83 30 72C19 72 10 64 10 49C10 34 19 26 30 26C30 15 38 6 53 6Z"/>
+    <clipPath id="clip5"><use href="#clover5"/></clipPath>
+  </defs>
+  <use href="#clover5" transform="translate(6 7)" fill="#191A23"/>
+  <use href="#clover5" fill="#B9FF66" stroke="#191A23" stroke-width="2"/>
+  <g clip-path="url(#clip5)">
+    <path d="M22 96C24 76 37 68 53 68C69 68 82 76 84 96Z" fill="#191A23"/>
+    <path d="M42 68H64L53 84L42 68Z" fill="#FFFFFF"/>
+    <rect x="46" y="54" width="14" height="16" rx="6" fill="#DCDCDC"/>
+    <circle cx="53" cy="43" r="15.5" fill="#E8E8E8" stroke="#191A23" stroke-width="1.8"/>
+    <path d="M38 37C38 27 45 23 53 23C61 23 68 27 68 37C63 32 58 31 53 31C48 31 43 32 38 37Z" fill="#2A2B36"/>
+    <circle cx="47.5" cy="42" r="1.8" fill="#191A23"/>
+    <circle cx="58.5" cy="42" r="1.8" fill="#191A23"/>
+    <path d="M48 49.5C51 51.5 55 51.5 58 49.5" stroke="#191A23" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+</svg>
